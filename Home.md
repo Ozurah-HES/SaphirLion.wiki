@@ -9,7 +9,8 @@ L'application a été développée par [Jonas Allemann](https://github.com/Ozura
 # Documents
 - [Cahier des charges (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539331/SaphirLion.-.CdC.pdf)
 - [Rapport (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539296/SaphirLion.-.Rapport.pdf)
-- [Guide d'installation (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539310/SaphirLion.-.Guide.utilisation.pdf)
+- [Guide d'installation (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539389/SaphirLion.-.Guide.installation.pdf)
+
 
 
 
