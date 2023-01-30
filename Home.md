@@ -7,6 +7,7 @@ Saphir Lion est une application web avec le framework Spring (Java) permettant d
 L'application a été développée par [Jonas Allemann](https://github.com/Ozurah) dans le cadre du cours de "JEE/Spring" de 3ème année en développement logiciel, en ingénierie à la [Haute Ecole Arc](https://he-arc.ch/).
 
 # Documents
+**[Lié au tag `v1-Rendu-Final`](https://github.com/Ozurah-HES/SaphirLion/releases/tag/v1-Rendu-Final)** :
 - [Cahier des charges (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539331/SaphirLion.-.CdC.pdf)
 - [Rapport (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539296/SaphirLion.-.Rapport.pdf)
 - [Guide d'installation (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539389/SaphirLion.-.Guide.installation.pdf)
