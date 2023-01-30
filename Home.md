@@ -1,0 +1,13 @@
+# Saphir Lion
+
+Avec **Saphir Lion** ne soyez plus perdu dans les séries que vous avez, retrouvez rapidement votre avancé !
+
+Saphir Lion est une application web avec le framework Spring (Java) permettant de gérer sa bibliothèque de mangas (ou autres livres).
+
+L'application a été développée par [Jonas Allemann](https://github.com/Ozurah) dans le cadre du cours de "JEE/Spring" de 3ème année en développement logiciel, en ingénierie à la [Haute Ecole Arc](https://he-arc.ch/).
+
+# Documents
+- [Cahier des charges (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10535029/Allemann-CdC-Spring.pdf)
+- [Rapport (PDF)]()
+- [Guide d'installation (PDF)]()
+
