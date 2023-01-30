@@ -8,6 +8,8 @@ L'application a été développée par [Jonas Allemann](https://github.com/Ozura
 
 # Documents
 - [Cahier des charges (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10535029/Allemann-CdC-Spring.pdf)
-- [Rapport (PDF)]()
-- [Guide d'installation (PDF)]()
+- [Rapport (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539296/SaphirLion.-.Rapport.pdf)
+- [Guide d'installation (PDF)](https://github.com/Ozurah-HES/SaphirLion/files/10539295/SaphiLion.-.Guide.utilisation.pdf)
+
+
 
